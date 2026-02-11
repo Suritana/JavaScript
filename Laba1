@@ -1,0 +1,149 @@
+// 1.1
+let var1 = 42;
+let var2 = "hello";
+let var3 = true;
+let var4 = { name: "John" };
+let var5 = undefined;
+
+console.log(typeof var1);
+console.log(typeof var2);
+console.log(typeof var3);
+console.log(typeof var4);
+console.log(typeof var5);
+
+// 1.2
+let x = 5;
+let y = 10;
+
+console.log(x == y);
+console.log(x < y);
+console.log(x <= y);
+console.log(x > y);
+
+// 1.3
+let a = false;
+let b = null;
+let c = undefined;
+
+console.log(a);
+console.log(b);
+console.log(c);
+
+// 1.4
+console.log("1" + 2 + 3); // "123" — конкатенация строк
+console.log(1 + 2 + "3"); // "33" — сначала 1+2=3, затем "3"+3="33"
+console.log("1" - 2);     // -1 — строка преобразуется в число
+console.log("1" + -2);    // "1-2" — конкатенация строки и отрицательного числа
+console.log("1" + "1" - "1"); // 10 — сначала "11" - "1" = 11 - 1 = 10
+console.log("foo" + - "bar"); // "fooNaN" — "bar" не число, дает NaN
+console.log(0 == "0");    // true — нестрогое сравнение, приведение типов
+console.log(0.5 + 0.1 == 0.6); // true — 0.6 точно представимо
+console.log(0.1 + 0.2 == 0.3); // false — погрешность IEEE 754
+console.log(true + true + true == 3); // true — true = 1, сумма = 3
+console.log(true == 1);   // true
+console.log(true === 1);  // false — строгое сравнение, разные типы
+console.log(1 < 2 < 3);   // true — 1<2=true=1, 1<3=true
+console.log(3 > 2 > 1);   // false — 3>2=true=1, 1>1=false
+console.log(9007199254740991 + 1 == 9007199254740991 + 2); // true — переполнение int64
+console.log(Math.sqrt(-1) == Math.sqrt(-1)); // false — NaN != NaN
+
+// 1.5
+let str1 = 'Кто ';
+let str2 = 'ты ';
+let str3 = 'такой?';
+let concatenation = str1 + str2 + str3;
+
+console.log(concatenation);
+
+// 1.6
+let str = "20";
+let a6 = 5;
+
+console.log(str + a6); // "205" — конкатенация
+console.log(str - a6); // 15 — строка преобразуется в число
+console.log(str * "2"); // 40 — обе строки в числа
+console.log(str / 2);   // 10 — строка в число
+
+// 1.7
+let a7 = "12";
+let b7 = "7.15";
+let remainder = parseFloat(a7) % parseFloat(b7);
+let rounded = Math.round(remainder);
+console.log(rounded); // 5
+
+// 1.8
+let x8 = 5;
+let numerator = x8 ** 2 - 7 * x8 + 10;
+let denominator = x8 ** 2 - 8 * x8 + 12;
+let result8 = numerator / denominator;
+console.log(result8);
+
+// 1.9
+let email = "test@example.com";
+if (!email.includes("@")) {
+    console.log("Предупреждение: email не содержит @");
+}
+
+// 2.1
+let age = 25;
+if (age >= 18 && age <= 30) {
+    console.log("Для молодежи");
+} else {
+    console.log("Для всех возрастов");
+}
+
+if (age >= 1 && age <= 17) {
+    console.log("Для детей");
+}
+
+// 2.2
+let a2 = 10, b2 = 20;
+let max = a2 > b2 ? a2 : b2;
+console.log(max);
+
+// 2.3
+let crows = 4;
+let word;
+switch (crows) {
+    case 1:
+        word = "ворона";
+        break;
+    case 2:
+    case 3:
+    case 4:
+        word = "вороны";
+        break;
+    default:
+        word = "ворон";
+}
+console.log(`На ветке сидит ${crows} ${word}`);
+
+// 2.4
+let i = 0;
+while (i <= 50) {
+    if (i % 2 !== 0) console.log(i);
+    i++;
+}
+
+for (let j = 0; j <= 50; j++) {
+    if (j % 2 !== 0) console.log(j);
+}
+
+// 2.5
+let sum = 0;
+for (let k = 1; k <= 15; k++) {
+    if (k === 5 || k === 7) continue;
+    sum += k;
+}
+console.log(sum);
+
+// 2.6
+let base = 2;
+let exponent = 5;
+let result = 1;
+let count = 0;
+while (count < exponent) {
+    result *= base;
+    count++;
+}
+console.log(result);
